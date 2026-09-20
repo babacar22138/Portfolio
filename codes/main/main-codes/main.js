@@ -7,7 +7,7 @@ function ecritLogin() {
         index++;
         setTimeout(ecritLogin, 40);
     } else {
-        setTimeout(ecritPassword, 800);
+        setTimeout(ecritPassword, 500);
     }
 }
 
@@ -19,7 +19,7 @@ function ecritPassword() {
         index2++;
         setTimeout(ecritPassword, 70);
     } else {
-        setTimeout(startApp, 500);
+        setTimeout(startApp, 150);
         identifant.classList.remove('curseur');
     }
 }
@@ -36,14 +36,14 @@ function ecritPassword() {
 //     }
 // }
 
-setTimeout(ecritLogin, 1000);
+setTimeout(ecritLogin, 700);
 
 function startApp() {
     loader.classList.add('loader-hidden');
     setTimeout(() => {
         content.style.opacity = "1";
     }, 400);
-    setTimeout(acceuilVisible, 400);
+    setTimeout(acceuilVisible, 50);
 }
 
 // ---- apparition des sections après scroll ----
@@ -141,7 +141,7 @@ const welcome1 = document.getElementById('welcome');
 const loader = document.getElementById('loader');
 const content = document.getElementById('main-content');
 const loginContent = "Babacar.Sow";
-const passwordContent = "*******";
+const passwordContent = "*****";
 const welcomeContent = "Welcome to my portfolio !";
 let index = 0;
 let index2 = 0;
